@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pick My Engine | Game engine recommender</title>
+  <meta name="description" content="Answer four questions and find a game engine that fits your project.">
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Internal CSS: styles specific to this page */
+    .intro { border-left: 8px solid #ffc928; padding-left: 1rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="#top">Pick My Engine</a>
+    <button id="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu">
+      <a href="#quiz">Quiz</a>
+      <a href="#engines">Engines</a>
+      <a href="#how">How it works</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section id="quiz">
+      <div class="intro">
+        <h1>Which engine should build your game?</h1>
+        <p>Answer four questions. The scores update as you choose.</p>
+      </div>
+      <div class="workspace">
+        <div id="questions"></div>
+        <aside>
+          <h2>Match scores</h2>
+          <div id="bars"></div>
+          <p id="result" aria-live="polite">Answer all four questions to get your pick.</p>
+          <button id="reset" type="button">Start over</button>
+        </aside>
+      </div>
+    </section>
+
+    <section id="engines">
+      <h2>Meet the engines</h2>
+      <div class="grid">
+        <article id="godot"><h3>Godot</h3><p>A free, open-source engine with a small download and a friendly scripting language, GDScript.</p><p><strong>Good for:</strong> 2D games, learners and solo developers.</p><a href="https://godotengine.org">Visit Godot</a></article>
+        <article id="unity"><h3>Unity</h3><p>A versatile C# engine with a large asset store and many tutorials. Free and paid plans.</p><p><strong>Good for:</strong> mobile, VR and cross-platform games.</p><a href="https://unity.com">Visit Unity</a></article>
+        <article id="unreal"><h3>Unreal Engine</h3><p>A high-end 3D engine using C++ and visual Blueprints. Royalties can apply to successful games.</p><p><strong>Good for:</strong> realistic 3D on PC and consoles.</p><a href="https://www.unrealengine.com">Visit Unreal</a></article>
+        <article id="gamemaker"><h3>GameMaker</h3><p>A focused 2D engine with its own language, GML. Commercial releases need a paid licence.</p><p><strong>Good for:</strong> fast 2D prototypes and arcade games.</p><a href="https://gamemaker.io">Visit GameMaker</a></article>
+      </div>
+      <p style="font-size: 0.9rem; font-style: italic;">Licensing terms change, so check each official site before you release a game.</p>
+    </section>
+
+    <section id="how">
+      <h2>How it works</h2>
+      <ol>
+        <li>Tell us your game style, experience, platform and priority.</li>
+        <li>Each answer adds points to the engines that suit it.</li>
+        <li>The highest score is your suggestion. Try it with a small prototype first.</li>
+      </ol>
+    </section>
+
+    <section id="contact">
+      <h2>Ask us about your project</h2>
+      <p>Email: hello@pickmyengine.example<br>Location: Karachi, Pakistan</p>
+      <form id="contact-form" novalidate>
+        <label for="name">Name</label>
+        <input id="name" autocomplete="name">
+        <small id="name-error"></small>
+        <label for="email">Email</label>
+        <input id="email" type="email" autocomplete="email">
+        <small id="email-error"></small>
+        <label for="message">Message</label>
+        <textarea id="message" rows="4"></textarea>
+        <small id="message-error"></small>
+        <button type="submit">Check and send</button>
+        <p id="form-status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer><p>&copy; 2026 Pick My Engine. A student lab project, not affiliated with any engine maker.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+AI PROMPTS - Pick My Engine
+Tool used: Claude. The site was generated from one request (the lab brief plus
+"make the website about a game engine recommender, Pick My Engine").
+The focused prompts below reproduce each content area; run and refine them,
+then record your own changes.
+
+1. Brand identity
+"Act as a brand designer. Create a name, tagline, tone and colour palette for
+Pick My Engine, a tool that helps new developers choose a game engine."
+
+2. Headings and body content
+"Write short, plain headings and text for: a 4-question quiz, an engine list,
+a How it works section and a contact section."
+
+3. Product descriptions
+"Describe Godot, Unity, Unreal Engine and GameMaker in two sentences each,
+with what each is good for. Avoid exact prices."
+
+4. Contact details
+"Create clearly fictional contact details for a student project based in
+Karachi, using an .example email domain."
+
+5. Quiz logic
+"Write JavaScript that scores four engines from four multiple-choice answers,
+updates progress bars live and highlights the winner, including ties."
+
+My refinements:
+- (add your own here)
