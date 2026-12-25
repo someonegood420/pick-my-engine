@@ -4,7 +4,7 @@ A responsive single-page site that recommends a game engine (Godot, Unity,
 Unreal Engine or GameMaker) from a four-question quiz.
 
 ## Live demo
-https://YOURUSERNAME.github.io/pick-my-engine/
+https://someonegood420.github.io/pick-my-engine/
 
 ## Features
 - Live quiz scoring with DOM manipulation
